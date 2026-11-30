@@ -414,6 +414,18 @@ h2.kau{font-size:10cqw;line-height:1.2;margin:0 0 5cqw}
 .p4-boxes b{font-size:8cqw!important}
 .p4-boxes small{font-size:2.6cqw!important}
 .p4-btn{font-size:3.6cqw!important}
+
+/* ---- envelope picture cover (doors open) ---- */
+#cover{--cw:min(100vw,430px);--W:max(var(--cw),56.34vh);--off:calc((var(--cw) - var(--W))/2)}
+#cover .half{position:relative;width:50%;height:100%;box-shadow:none;transition:transform 1.4s cubic-bezier(.77,0,.18,1);
+  background:url(assets/envelope.jpg) var(--off) center/var(--W) auto no-repeat,#efe8da}
+#cover .half.r{background:url(assets/envelope.jpg) calc(var(--off) - var(--cw)/2) center/var(--W) auto no-repeat,#efe8da}
+#cover.open .half.l{transform:translateX(-102%)}
+#cover.open .half.r{transform:translateX(102%)}
+#center{top:50.2%!important}
+#seal{width:156px!important;height:162px!important}
+.hint{top:calc(50.2% + 104px)!important}
+.hint .sans{color:#8a7455!important}
 </style>
 </head>
 <body class="locked">
@@ -440,18 +452,7 @@ h2.kau{font-size:10cqw;line-height:1.2;margin:0 0 5cqw}
   </defs>
 </svg>
 <div id="cover">
-  <div class="env-body">
-    <div class="fl fl-l"></div><div class="fl fl-r"></div><div class="fl fl-b"></div>
-  </div>
-  <svg class="creases" viewBox="0 0 100 100" preserveAspectRatio="none">
-    <g fill="none" vector-effect="non-scaling-stroke">
-      <line x1="0" y1="100" x2="50" y2="56" stroke="rgba(110,92,64,.30)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
-      <line x1="100" y1="100" x2="50" y2="56" stroke="rgba(110,92,64,.30)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
-      <line x1="0.4" y1="100" x2="50.4" y2="56" stroke="rgba(255,255,255,.95)" stroke-width="1" vector-effect="non-scaling-stroke"/>
-      <line x1="99.6" y1="100" x2="49.6" y2="56" stroke="rgba(255,255,255,.95)" stroke-width="1" vector-effect="non-scaling-stroke"/>
-    </g>
-  </svg>
-  <div class="flap-wrap"><div class="flap"><div class="fl fl-t"></div></div></div>
+  <div class="half l"></div><div class="half r"></div>
 
   <div id="center" title="Tap to open">
     <div id="seal"><div class="sh l"><img src="assets/seal.png" alt=""></div><div class="sh r"><img src="assets/seal.png" alt=""></div></div>
