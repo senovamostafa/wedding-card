@@ -3,19 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wedding Invitation</title>
-<meta name="description" content="You are warmly invited to a wedding celebration. Tap to open your invitation.">
-<meta name="theme-color" content="#efe8da">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Wedding Invitation">
-<meta property="og:description" content="You are warmly invited. Tap to open your invitation.">
-<meta property="og:image" content="https://senovamostafa.github.io/wedding-card/assets/preview.jpg?v=1">
-<meta property="og:image:width" content="800">
-<meta property="og:image:height" content="800">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Wedding Invitation">
-<meta name="twitter:description" content="You are warmly invited. Tap to open your invitation.">
-<meta name="twitter:image" content="https://senovamostafa.github.io/wedding-card/assets/preview.jpg?v=1">
+<title>Zahid &amp; Senova - Wedding</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400&family=Amiri:wght@400;700&family=Italiana&family=Poiret+One&family=Alegreya+Sans:wght@400;500;700&family=Kaushan+Script&display=swap" rel="stylesheet">
 <style>
@@ -491,6 +479,31 @@ h2.kau{font-size:calc(var(--u)*10);line-height:1.2;margin:0 0 calc(var(--u)*5)}
 .h2-title .w,.h2-title .i,.h2-mono,.p2-bismillah,h2.kau{overflow-wrap:break-word}
 img{max-width:100%}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+/* ===== page 3 (updated design): values on paper, labels plain, icons ===== */
+.tl-row{height:calc(var(--u)*30)!important}
+.cell.l{justify-content:flex-start;padding-left:var(--gut)!important;padding-right:0!important}
+.cell.r{justify-content:flex-start;padding-left:calc(var(--u)*5)!important;padding-right:var(--gut)!important}
+.cell.r.rl{justify-content:flex-end;padding-left:0!important;padding-right:var(--gut)!important}
+.lab{flex:none;font-family:'Kaushan Script',cursive;font-size:calc(var(--u)*9.4);line-height:1.1;color:var(--brown);padding:0 calc(var(--u)*1.6)}
+.conn.dstart,.conn.dend{position:relative}
+.conn.dstart::before,.conn.dend::after{content:"";position:absolute;top:50%;width:calc(var(--u)*2.1);height:calc(var(--u)*2.1);margin-top:calc(var(--u)*-1.05);background:var(--brown);transform:rotate(45deg)}
+.conn.dstart::before{left:calc(var(--u)*-.2)}
+.conn.dend::after{right:calc(var(--u)*-.2)}
+.p3paper{position:relative;flex:none;width:calc(var(--u)*36);min-height:calc(var(--u)*14.5);box-sizing:border-box;
+  background:url(assets/paper.svg) center/100% 100% no-repeat;display:flex;align-items:center;justify-content:center;
+  padding:calc(var(--u)*3.2) calc(var(--u)*3.4) calc(var(--u)*4.2);text-align:center}
+.p3paper span{font-family:'Alegreya Sans',sans-serif;font-weight:500;font-size:max(12px,calc(var(--u)*5));line-height:1.18;color:#4a2e12}
+.p3paper .ico{position:absolute;height:auto}
+.p3paper .ir{right:0;top:calc(var(--u)*-9)}
+.p3paper .il{left:calc(var(--u)*-.5);top:calc(var(--u)*-8)}
+.p3paper img[src*="weather"]{width:calc(var(--u)*12.6)}
+.p3paper img[src*="calendar"]{width:calc(var(--u)*10.2)}
+.p3paper img[src*="building"]{width:calc(var(--u)*13.4);top:calc(var(--u)*-8.4)}
+.p3paper img[src*="pin"]{width:calc(var(--u)*7.4);top:calc(var(--u)*-8.8)}
+.p3paper img[src*="clock"]{width:calc(var(--u)*9.4);top:calc(var(--u)*-8.2)}
+.p3paper{width:calc(var(--u)*39)!important;padding-left:calc(var(--u)*2)!important;padding-right:calc(var(--u)*2)!important}
+.p3paper span{font-size:max(12px,calc(var(--u)*4.4))!important}
 </style>
 </head>
 <body class="locked">
@@ -560,11 +573,11 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   <section class="pg pg3">
     <div class="tline">
       <div class="tl-line"></div>
-      <div class="tl-row"><div class="cell l"><div class="paper"><span>Day</span></div><i class="conn"></i></div><b class="node"></b><div class="cell r val">Wednesday</div></div>
-      <div class="tl-row"><div class="cell l val">16th December 2026</div><b class="node"></b><div class="cell r"><i class="conn"></i><div class="paper flip"><span>Date</span></div></div></div>
-      <div class="tl-row"><div class="cell l"><div class="paper"><span>Venue</span></div><i class="conn"></i></div><b class="node"></b><div class="cell r val">Sea Shell Party Center</div></div>
-      <div class="tl-row"><div class="cell l val">Rajlokhi, Uttara,<br>Dhaka</div><b class="node"></b><div class="cell r"><i class="conn"></i><div class="paper flip"><span>Place</span></div></div></div>
-      <div class="tl-row"><div class="cell l"><div class="paper"><span>Time</span></div><i class="conn"></i></div><b class="node"></b><div class="cell r val">01:00 PM</div></div>
+      <div class="tl-row"><div class="cell l"><span class="lab">Day</span><i class="conn dstart"></i></div><b class="node"></b><div class="cell r pv"><div class="p3paper"><img class="ico ir" src="assets/ico-weather.png" alt=""><span>Wednesday</span></div></div></div>
+      <div class="tl-row"><div class="cell l pv"><div class="p3paper"><img class="ico il" src="assets/ico-calendar.png" alt=""><span>16th December 2026</span></div></div><b class="node"></b><div class="cell r rl"><i class="conn dend"></i><span class="lab">Date</span></div></div>
+      <div class="tl-row"><div class="cell l"><span class="lab">Venue</span><i class="conn dstart"></i></div><b class="node"></b><div class="cell r pv"><div class="p3paper"><img class="ico ir" src="assets/ico-building.png" alt=""><span>Sea Shell Party Center</span></div></div></div>
+      <div class="tl-row"><div class="cell l pv"><div class="p3paper"><img class="ico il" src="assets/ico-pin.png" alt=""><span>Rajlokhi, Uttara<br>Dhaka</span></div></div><b class="node"></b><div class="cell r rl"><i class="conn dend"></i><span class="lab">Place</span></div></div>
+      <div class="tl-row"><div class="cell l"><span class="lab">Time</span><i class="conn dstart"></i></div><b class="node"></b><div class="cell r pv"><div class="p3paper"><img class="ico ir" src="assets/ico-clock.png" alt=""><span>01:00 PM</span></div></div></div>
     </div>
     <div class="scroll-cue"><i></i></div>
   </section>
