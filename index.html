@@ -518,6 +518,21 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .p3paper img[src*="building"]{width:calc(var(--u)*13.7)!important;right:calc(var(--u)*.6)!important;top:calc(var(--u)*-6.1)!important}
 .p3paper img[src*="pin"]{width:calc(var(--u)*6.5)!important;left:calc(var(--u)*-1.8)!important;top:calc(var(--u)*-6.6)!important}
 .p3paper img[src*="clock"]{width:calc(var(--u)*8.7)!important;right:calc(var(--u)*-1.6)!important;top:calc(var(--u)*-4.3)!important}
+
+/* ===== soft glow on the ring ===== */
+.hw{position:relative;display:block;width:100%}
+.hw .h2-hands{display:block}
+.rg{position:absolute;left:52.3%;top:21.5%;width:calc(var(--u)*30);height:calc(var(--u)*30);margin:calc(var(--u)*-15) 0 0 calc(var(--u)*-15);border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,250,225,.85) 0,rgba(255,226,140,.55) 14%,rgba(240,196,100,.24) 38%,rgba(240,196,100,0) 68%);
+  animation:ringpulse 2.8s ease-in-out infinite}
+@keyframes ringpulse{0%,100%{transform:scale(.8);opacity:.25}50%{transform:scale(1.1);opacity:.6}}
+.rs{position:absolute;pointer-events:none;background:#fffbe6;clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);
+  filter:drop-shadow(0 0 3px rgba(240,200,100,.8));opacity:0;animation:twinkle 2.8s ease-in-out infinite}
+.rs1{left:52.3%;top:21.5%;width:calc(var(--u)*6);height:calc(var(--u)*6);margin:calc(var(--u)*-3) 0 0 calc(var(--u)*-3)}
+.rs2{left:46.5%;top:15%;width:calc(var(--u)*3.4);height:calc(var(--u)*3.4);margin:calc(var(--u)*-1.7) 0 0 calc(var(--u)*-1.7);animation-delay:.8s}
+.rs3{left:58.5%;top:27%;width:calc(var(--u)*3);height:calc(var(--u)*3);margin:calc(var(--u)*-1.5) 0 0 calc(var(--u)*-1.5);animation-delay:1.5s}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.2) rotate(0)}50%{opacity:.7;transform:scale(1) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){.rg,.rs{animation:none}.rg{opacity:.35}}
 </style>
 </head>
 <body class="locked">
@@ -562,7 +577,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     <div class="pg1-flow">
       <div class="h2-title reveal"><span class="w">WEDDING</span><span class="i">invitation</span></div>
       <div class="h2-mono reveal">Z&amp;S</div>
-      <img class="h2-hands reveal" src="assets/hands-ring.png" alt="">
+      <div class="hw reveal"><img class="h2-hands" src="assets/hands-ring.png" alt="">
+        <span class="rg"></span><span class="rs rs1"></span><span class="rs rs2"></span><span class="rs rs3"></span></div>
       <p class="h2-invite reveal">Together with their families<br>invite you to celebrate their wedding</p>
     </div>
     <div class="scroll-cue"><i></i></div>
